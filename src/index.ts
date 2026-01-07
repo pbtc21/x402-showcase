@@ -162,7 +162,7 @@ const HTML = `<!DOCTYPE html>
                     Instantly refill any Stacks wallet with STX or sBTC. Perfect for testing,
                     onboarding new users, or topping up wallets programmatically.
                 </p>
-                <div class="url">POST https://coin-refill.p-d07.workers.dev/refill</div>
+                <div class="url">POST https://refill.pbtc21.dev/refill</div>
                 <div class="meta">
                     <div class="meta-item">
                         <span>Accepts:</span>
@@ -186,7 +186,7 @@ const HTML = `<!DOCTYPE html>
                     Calculate potential yield on sBTC deposits. Returns APY projections
                     based on current DeFi rates and historical performance.
                 </p>
-                <div class="url">POST https://sbtc-yield-x402.p-d07.workers.dev/calculate-yield</div>
+                <div class="url">POST https://yield.pbtc21.dev/calculate-yield</div>
                 <div class="meta">
                     <div class="meta-item">
                         <span>Accepts:</span>
@@ -209,7 +209,7 @@ const HTML = `<!DOCTYPE html>
                     Deposit sBTC into a yield-generating vault. Automatically compounds
                     interest and manages positions across DeFi protocols.
                 </p>
-                <div class="url">POST https://sbtc-yield-vault.p-d07.workers.dev/deposit</div>
+                <div class="url">POST https://vault.pbtc21.dev/deposit</div>
                 <div class="meta">
                     <div class="meta-item">
                         <span>Accepts:</span>
@@ -233,7 +233,7 @@ const HTML = `<!DOCTYPE html>
                     Withdraw sBTC plus accrued yield from the vault. Includes automatic
                     position unwinding and fee calculation.
                 </p>
-                <div class="url">POST https://sbtc-yield-vault.p-d07.workers.dev/withdraw</div>
+                <div class="url">POST https://vault.pbtc21.dev/withdraw</div>
                 <div class="meta">
                     <div class="meta-item">
                         <span>Accepts:</span>
@@ -262,7 +262,7 @@ const HTML = `<!DOCTYPE html>
 
 <span class="comment">// Call any endpoint - payment is automatic</span>
 <span class="keyword">const</span> result = <span class="keyword">await</span> client.<span class="func">call</span>(
-  <span class="string">"https://coin-refill.p-d07.workers.dev/refill"</span>,
+  <span class="string">"https://refill.pbtc21.dev/refill"</span>,
   {
     body: { token: <span class="string">"STX"</span>, amount: 1000000, recipient: <span class="string">"SP..."</span> }
   }
